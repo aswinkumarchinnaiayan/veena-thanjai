@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { Award, ChevronRight, CheckCircle, MessageCircle, Heart, Users } from "lucide-react";
 import Veena from "../assets/images/Veena.png";
-import small_veena from "../assets/images/Saraswathi.jpg";
+import saraswathi from "../assets/images/saraswathi.jpg";
 export default function About() {
   const [showStoryDetail, setShowStoryDetail] = useState(false);
 
@@ -41,7 +41,7 @@ export default function About() {
             {/* Overlapping smaller image representing artisan handcraft */}
             <div className="absolute -bottom-8 -right-8 w-60 h-44 rounded-2xl overflow-hidden border-[8px] border-white hero-shadow z-20 hidden sm:block">
               <img
-                src={small_veena}
+                src={saraswathi}
                 alt="Artisan polishing seasoned jackwood"
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"
