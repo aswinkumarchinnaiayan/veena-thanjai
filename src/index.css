@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Poppins", "Inter", sans-serif;
+  --font-button: "Inter", sans-serif;
+
+  --color-rosewood: #5B2C06;
+  --color-wood: #A97142;
+  --color-gold: #D4AF37;
+  --color-ivory: #FAF7F2;
+  --color-sand: #F4E8D6;
+  --color-charcoal: #2B1A12;
+  --color-clay: #E4D8C7;
+  --color-forest: #3A7D44;
+}
+
+/* Custom premium styles */
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: var(--color-ivory);
+  color: var(--color-charcoal);
+}
+
+section {
+  scroll-margin-top: 90px;
+}
+
+.font-serif-elegant {
+  font-family: var(--font-serif);
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #B8860B 100%);
+}
+
+.wood-texture {
+  background-color: #5B2C06;
+}
+
+.glass-nav {
+  background: rgba(250, 247, 242, 0.85);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #E4D8C7;
+}
+
+.hero-shadow {
+  box-shadow: 0 20px 40px rgba(91, 44, 6, 0.1);
+}
+
+.stat-divider {
+  height: 40px;
+  width: 1px;
+  background-color: #E4D8C7;
+}
+
+/* Luxury card shadow effects */
+.luxury-shadow {
+  box-shadow: 0 4px 30px rgba(91, 44, 6, 0.04);
+}
+
+.luxury-shadow-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.luxury-shadow-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 40px rgba(91, 44, 6, 0.08);
+}
+
+/* Gold gradient shimmer effect for luxury hover states */
+.gold-shimmer-btn {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+.gold-shimmer-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -50%;
+  width: 200%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(255, 255, 255, 0.15),
+    transparent
+  );
+  transform: skewX(-25deg);
+  transition: 0.75s;
+}
+.gold-shimmer-btn:hover::after {
+  left: 125%;
+}
+
+/* Styled scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-ivory);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-wood);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-rosewood);
+}
+

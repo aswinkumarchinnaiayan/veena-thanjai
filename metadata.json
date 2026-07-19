@@ -1,0 +1,6 @@
+{
+  "name": "Sri Saraswati Veena Works",
+  "description": "Premium handcrafted Saraswati Veenas, preserving traditional Indian music heritage and luxury craftsmanship since generations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
